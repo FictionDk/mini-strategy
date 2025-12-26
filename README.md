@@ -1,3 +1,6 @@
+
+代码结构：
+```
 mini-strategy/
 ├── public/
 │   └── data/               # 存放预设地图 JSON 或 静态资源
@@ -25,3 +28,4 @@ mini-strategy/
 │   └── main.jsx
 ├── package.json
 └── tailwind.config.js      # 强烈建议使用 Tailwind 处理 UI 布局
+```
